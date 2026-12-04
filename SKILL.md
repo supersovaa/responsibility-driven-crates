@@ -7,6 +7,14 @@ description: Use when designing, changing, or reviewing the structure or naming 
 
 Start with the smallest workspace structure that explains the project’s current responsibilities, including during a review with no proposed crate changes. Keep responsibilities together while they evolve together. Consider a separate crate when a responsibility becomes independently meaningful.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | Rust の crate・workspace 構成を設計する |
+| 実装 | Rust の crate・workspace 構成を変更する |
+| レビュー | Rust の crate・workspace 構成をレビューする |
+
 ## Core rule
 
 Group strongly related responsibilities together first.
